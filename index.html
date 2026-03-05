@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main id="main-container">
+        <h1>Generate a <span id="green-text">random password</span></h1>
+        <p>Never use an insecure password again.</p>
+
+        <div id="controls">
+            <label for="password-length" class="control-row">
+                <span>Password length:</span>
+                <span id="length-value">15</span>
+            </label>
+            <input type="range" id="password-length" min="6" max="30" value="15">
+
+            <label class="toggle-option">
+                <input type="checkbox" id="include-numbers" checked>
+                <span>Include numbers</span>
+            </label>
+
+            <label class="toggle-option">
+                <input type="checkbox" id="include-symbols" checked>
+                <span>Include symbols</span>
+            </label>
+        </div>
+
+        <button id="generate-btn">Generate Password</button>
+
+        <div id="password-holders">
+            <button id="first-holder" class="holder">Click Generate</button>
+            <button id="second-holder" class="holder">Click Generate</button>
+        </div>
+
+        <small id="copy-status">Click a password to copy it.</small>
+
+        <footer id="app-footer">
+            <p>Coded by Frenchman &copy; 2026</p>
+            <div id="social-icons" aria-label="Social media icons">
+                <span class="social-icon" aria-label="Instagram"><i class="bi bi-instagram"></i></span>
+                <span class="social-icon" aria-label="X"><i class="bi bi-twitter-x"></i></span>
+                <span class="social-icon" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></span>
+                <span class="social-icon" aria-label="GitHub"><i class="bi bi-github"></i></span>
+            </div>
+        </footer>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
